@@ -11,7 +11,7 @@ window.QUADFIT_CONFIG = {
   instagramUrl: "https://www.instagram.com/quadfit_gym/",
 
   // From the Google listing (plus code address)
-  addressLines: ["2P45+J4F, Paingottoor", "Keralam 686671"],
+  addressLines: ["First floor, Machiyanickal Arcade, Paingottoor", "Keralam 686671"],
   mapsQuery: "Quadfit Fitness Studio, 2P45+J4F, Paingottoor",
 
   hours: [
