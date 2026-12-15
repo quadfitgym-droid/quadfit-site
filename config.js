@@ -29,7 +29,7 @@ window.QUADFIT_CONFIG = {
      The repository that hosts this site. Uploads are saved here.
      See SETUP.md, step 4. */
   github: {
-    owner: "YOUR-GITHUB-USERNAME",
+    owner: "quadfitgym-droid",
     repo: "quadfit-site",
     branch: "main"
   },
