@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>QUADFIT Admin</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="config.js"></script>
+</head>
+<body class="admin">
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="assets/logo-192.png" alt="" width="44" height="44"><span>QUADFIT</span></a>
+    <div class="admin-top">
+      <span class="who" id="who" hidden></span>
+      <button class="btn btn-sm btn-ghost" id="logoutBtn" hidden>Log out</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <!-- LOGIN -->
+    <section class="panel" id="loginPanel">
+      <h1>Admin login</h1>
+      <p class="muted">Sign in to add photos and videos to the website.</p>
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="pw">Password</label>
+          <input id="pw" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-block" type="submit" id="loginBtn">Log in</button>
+        <div class="status" id="loginStatus" role="status" aria-live="polite"></div>
+      </form>
+      <details class="setup">
+        <summary>First-time setup / sign in with a GitHub token</summary>
+        <p class="muted small">Uploads are saved to the website's GitHub repository. Create a fine-grained GitHub token with <b>Contents: Read and write</b> access to only this repository (see SETUP.md). Then choose a strong admin password below.</p>
+        <form id="setupForm" novalidate>
+          <div class="field"><label for="tok">GitHub token</label><input id="tok" type="password" autocomplete="off" placeholder="github_pat_…"></div>
+          <div class="field"><label for="npw">New admin password <span class="opt">(12+ characters)</span></label><input id="npw" type="password" autocomplete="new-password"></div>
+          <div class="btn-row">
+            <button class="btn btn-sm" type="submit">Create encrypted login</button>
+            <button class="btn btn-sm btn-ghost" type="button" id="tokLoginBtn">Just sign in with token</button>
+          </div>
+          <div class="status" id="setupStatus" role="status" aria-live="polite"></div>
+          <div id="setupOut" hidden>
+            <p class="small">Copy this text into <code>config.js</code> as the value of <code>adminLogin</code>, inside the quotes. After that, the password alone is enough to log in.</p>
+            <textarea id="setupText" rows="4" readonly></textarea>
+            <button class="btn btn-sm btn-ghost" type="button" id="copyBtn">Copy</button>
+          </div>
+        </form>
+      </details>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dash" hidden>
+      <div class="panel">
+        <h1>Upload photos &amp; videos</h1>
+        <p class="muted">New uploads go live on the website automatically, usually within 1–2 minutes.</p>
+        <form id="upForm" novalidate>
+          <label class="drop" id="drop" for="files">
+            <input id="files" type="file" accept="image/*,video/mp4,video/webm,video/quicktime" multiple>
+            <strong>Tap to choose files</strong>
+            <span>or drag and drop. Photos are resized automatically. Videos up to 50 MB (short clips work best).</span>
+          </label>
+          <ul class="queue" id="queue"></ul>
+          <div class="grid2">
+            <div class="field">
+              <label for="section">Show it in</label>
+              <select id="section">
+                <option value="gallery">Gallery</option>
+                <option value="slideshow">Home page slideshow</option>
+                <option value="community">Open cardio · Treks · Matches</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="caption">Caption <span class="opt">(optional)</span></label>
+              <input id="caption" type="text" maxlength="80" placeholder="e.g. Sunday trek">
+            </div>
+          </div>
+          <button class="btn btn-block" type="submit" id="upBtn">Upload</button>
+          <div class="status" id="upStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h2>Add an Instagram reel</h2>
+        <p class="muted">Paste the link of a public Instagram post or reel. It will play in the "Watch the reels" section.</p>
+        <form id="igForm" novalidate>
+          <div class="grid2">
+            <div class="field"><label for="igUrl">Instagram link</label><input id="igUrl" type="url" inputmode="url" placeholder="https://www.instagram.com/reel/…"></div>
+            <div class="field"><label for="igCap">Title <span class="opt">(optional)</span></label><input id="igCap" type="text" maxlength="80"></div>
+          </div>
+          <button class="btn btn-block" type="submit" id="igBtn">Add reel</button>
+          <div class="status" id="igStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="row-between"><h2>On the website</h2><button class="btn btn-sm btn-ghost" id="refreshBtn" type="button">Refresh</button></div>
+        <div class="status" id="listStatus" role="status" aria-live="polite"></div>
+        <div class="admin-list" id="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

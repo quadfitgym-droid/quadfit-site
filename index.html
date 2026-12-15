@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>QUADFIT Fitness Studio | Gym in Paingottoor</title>
+  <meta name="description" content="QUADFIT Fitness Studio, a fully air-conditioned gym in Paingottoor. Strength training, personal training, cardio, CrossFit, open-cardio sessions, treks and fun matches.">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta property="og:title" content="QUADFIT Fitness Studio">
+  <meta property="og:description" content="Get fit, get strong, get started at QUADFIT! Gym in Paingottoor.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="QUADFIT home">
+      <img src="assets/logo-192.png" alt="" width="44" height="44">
+      <span>QUADFIT</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#programs">Programs</a>
+      <a href="#beyond">Cardio · Treks · Matches</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reels">Reels</a>
+      <a href="#visit">Visit</a>
+      <a href="#feedback">Feedback</a>
+      <a class="btn btn-sm" href="#contact">Contact us</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO with slideshow + contact form -->
+    <section class="hero" aria-label="Welcome">
+      <div class="slideshow" id="slideshow" aria-roledescription="carousel" aria-label="Gym photos">
+        <div class="slide slide-fallback is-active"></div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Fitness studio · Paingottoor · Est. 2024</p>
+          <h1>Get fit.<br>Get strong.<br><span class="accent">Get started.</span></h1>
+          <p class="lead">Strength, cardio, CrossFit and personal training in a fully air-conditioned studio, with a crew that also runs, treks and plays together.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="#contact">Book a visit</a>
+            <a class="btn btn-ghost" data-wa-link href="#" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg> WhatsApp us
+            </a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>5.0★</strong><span>Google rating</span></li>
+            <li><strong>5 AM</strong><span>Opens Mon–Sat</span></li>
+            <li><strong>100%</strong><span>Air conditioned</span></li>
+          </ul>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-card" id="contact">
+          <h2>Contact us</h2>
+          <p class="muted">Leave your name and number. We'll get back to you on WhatsApp.</p>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="cName">Your name</label>
+              <input id="cName" name="name" type="text" autocomplete="name" required maxlength="60" placeholder="e.g. Arjun">
+              <p class="err" id="cNameErr" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="cPhone">Phone number</label>
+              <div class="phone-wrap">
+                <span class="cc">+91</span>
+                <input id="cPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required maxlength="14" placeholder="10-digit mobile">
+              </div>
+              <p class="err" id="cPhoneErr" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="cInterest">Interested in <span class="opt">(optional)</span></label>
+              <select id="cInterest" name="interest">
+                <option value="">Choose one</option>
+                <option>Membership</option>
+                <option>Personal training</option>
+                <option>Weight loss</option>
+                <option>Weight gain</option>
+                <option>Strength / bodybuilding</option>
+                <option>CrossFit / cardio</option>
+                <option>Open cardio, treks &amp; matches</option>
+              </select>
+            </div>
+            <button class="btn btn-block" type="submit">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Send on WhatsApp
+            </button>
+            <div class="status" id="contactStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Strength training</span><span>Personal training</span><span>Open cardio</span><span>Trekking</span><span>Fun matches</span><span>CrossFit</span><span>Nutrition help</span><span>Body building</span>
+        <span>Strength training</span><span>Personal training</span><span>Open cardio</span><span>Trekking</span><span>Fun matches</span><span>CrossFit</span><span>Nutrition help</span><span>Body building</span>
+      </div>
+    </div>
+
+    <!-- BEYOND THE GYM -->
+    <section class="section beyond" id="beyond">
+      <div class="wrap">
+        <p class="kicker">More than a gym</p>
+        <h2 class="title">Open cardio. Treks. <span class="accent">Fun matches.</span></h2>
+        <p class="sub">QUADFIT gets out of the studio too. Join the crew for sessions that build fitness and friendships.</p>
+        <div class="beyond-grid">
+          <article class="beyond-card">
+            <div class="b-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-run"/></svg></div>
+            <h3>Open-cardio sessions</h3>
+            <p>High-energy group cardio that anyone can join. Push the pace together, sweat it out and leave buzzing.</p>
+          </article>
+          <article class="beyond-card">
+            <div class="b-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mountain"/></svg></div>
+            <h3>Trekking</h3>
+            <p>Group treks to the hills around us. Fresh air, big views and a real test of the legs you've been training.</p>
+          </article>
+          <article class="beyond-card">
+            <div class="b-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ball"/></svg></div>
+            <h3>Fun matches</h3>
+            <p>Friendly games between members. Competitive enough to be fun, relaxed enough for everyone to play.</p>
+          </article>
+        </div>
+        <div class="beyond-cta">
+          <p>Want in on the next session, trek or match?</p>
+          <a class="btn" data-wa-link data-wa-text="Hi QUADFIT! I'd like to join the next open-cardio session / trek / fun match. Please share the details." href="#" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Ask about the next one
+          </a>
+        </div>
+        <div class="media-grid" id="communityGrid" data-section="community" hidden></div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="section programs" id="programs">
+      <div class="wrap">
+        <p class="kicker">What we offer</p>
+        <h2 class="title">Training for every goal</h2>
+        <div class="prog-grid">
+          <div class="prog"><span>01</span><h3>Strength training</h3></div>
+          <div class="prog"><span>02</span><h3>Personal training</h3></div>
+          <div class="prog"><span>03</span><h3>Nutrition help</h3></div>
+          <div class="prog"><span>04</span><h3>Body building</h3></div>
+          <div class="prog"><span>05</span><h3>Weight loss</h3></div>
+          <div class="prog"><span>06</span><h3>Weight gain</h3></div>
+          <div class="prog"><span>07</span><h3>Cardio</h3></div>
+          <div class="prog"><span>08</span><h3>CrossFit</h3></div>
+        </div>
+
+        <div class="facilities">
+          <h3 class="fac-title">Our facilities</h3>
+          <ul class="fac-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dumbbell"/></svg>High-quality fitness equipment</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-coach"/></svg>Professional trainers</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-door"/></svg>Separate changing rooms &amp; restrooms</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-snow"/></svg>Fully air conditioned</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="wrap">
+        <p class="kicker">Inside QUADFIT</p>
+        <h2 class="title">Gallery</h2>
+        <div class="tabs" role="tablist" aria-label="Filter gallery">
+          <button role="tab" class="tab is-active" aria-selected="true" data-filter="all">All</button>
+          <button role="tab" class="tab" aria-selected="false" data-filter="image">Photos</button>
+          <button role="tab" class="tab" aria-selected="false" data-filter="video">Videos</button>
+        </div>
+        <div class="media-grid" id="galleryGrid" data-section="gallery"></div>
+        <div class="empty" id="galleryEmpty" hidden>
+          <p>Photos and videos are on their way. Meanwhile, see what's happening on Instagram.</p>
+          <a class="btn btn-ghost" data-ig-link href="#" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ig"/></svg> @<span data-ig-handle></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM REELS -->
+    <section class="section reels" id="reels">
+      <div class="wrap">
+        <p class="kicker">On Instagram</p>
+        <h2 class="title">Watch the reels</h2>
+        <div class="reel-grid" id="reelGrid"></div>
+        <div class="ig-cta">
+          <a class="btn" data-ig-link href="#" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ig"/></svg> View all videos on Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT / LOCATION -->
+    <section class="section visit" id="visit">
+      <div class="wrap visit-grid">
+        <div class="visit-info">
+          <p class="kicker">Find us</p>
+          <h2 class="title">Visit the studio</h2>
+          <address id="address"></address>
+          <table class="hours" id="hours" aria-label="Opening hours"></table>
+          <div class="visit-links">
+            <a class="link-tile" id="directionsLink" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span><strong>Directions</strong><small>Open in Google Maps</small></span>
+            </a>
+            <a class="link-tile" data-wa-link href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+              <span><strong>WhatsApp</strong><small data-phone></small></span>
+            </a>
+            <a class="link-tile" data-ig-link href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg>
+              <span><strong>Instagram</strong><small>@<span data-ig-handle></span></small></span>
+            </a>
+            <a class="link-tile" id="callLink" href="#">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+              <span><strong>Call</strong><small data-phone></small></span>
+            </a>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe id="mapFrame" title="QUADFIT on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANONYMOUS FEEDBACK -->
+    <section class="section feedback" id="feedback">
+      <div class="wrap narrow">
+        <p class="kicker">Speak freely</p>
+        <h2 class="title">Complaints &amp; queries</h2>
+        <p class="sub">No name or number needed. Tell us what's working, what isn't, or ask anything.</p>
+        <form id="anonForm" class="anon-card" novalidate>
+          <div class="chips" role="radiogroup" aria-label="Type of message">
+            <label class="chip"><input type="radio" name="kind" value="Query" checked><span>Query</span></label>
+            <label class="chip"><input type="radio" name="kind" value="Complaint"><span>Complaint</span></label>
+            <label class="chip"><input type="radio" name="kind" value="Suggestion"><span>Suggestion</span></label>
+          </div>
+          <div class="field">
+            <label for="aMsg">Your message</label>
+            <textarea id="aMsg" name="message" rows="5" maxlength="1000" required placeholder="Type your message here…"></textarea>
+            <div class="row-between"><p class="err" id="aMsgErr" aria-live="polite"></p><span class="count" id="aCount">0 / 1000</span></div>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <p class="privacy-note" id="anonNote"></p>
+          <button class="btn btn-block" type="submit" id="anonBtn">Send anonymously</button>
+          <div class="status" id="anonStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo-192.png" alt="QUADFIT Fitness Studio logo" width="72" height="72">
+        <p>Get fit, get strong,<br>get started at QUADFIT!</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p id="footAddress"></p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <p><a data-wa-link href="#" target="_blank" rel="noopener">WhatsApp</a><br>
+           <a data-ig-link href="#" target="_blank" rel="noopener">Instagram</a><br>
+           <a id="footCall" href="#" data-phone></a><br>
+           <a id="footEmail" href="#"></a></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <span>© <span id="year"></span> QUADFIT Fitness Studio</span>
+      <a href="admin.html" class="admin-link">Admin</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa-link href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <div class="lb-stage" id="lbStage"></div>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <!-- Icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.22-.08-.39-.12-.55.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.55-1.34-.76-1.84-.2-.48-.41-.42-.55-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2.5h10A4.5 4.5 0 0 1 21.5 7v10a4.5 4.5 0 0 1-4.5 4.5H7A4.5 4.5 0 0 1 2.5 17V7A4.5 4.5 0 0 1 7 2.5Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.11.35.03.74-.25 1.02L6.6 10.8Z"/></symbol>
+    <symbol id="i-run" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 5.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9.8 8.9 7 23h2.1l1.8-8 2.1 2v6h2v-7.5l-2.1-2 .6-3A7.3 7.3 0 0 0 19 13v-2a5 5 0 0 1-4.3-2.4l-1-1.6a2.1 2.1 0 0 0-1.7-1c-.3 0-.5.1-.8.1L6 7.3V12h2V8.6l1.8-.7Z"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path fill="currentColor" d="M14 6 10.25 11l2.85 3.8-1.6 1.2L7 10l-6 8h22L14 6Z"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm0 4.5 4 2.9-1.5 4.6h-5L8 9.9 12 7Zm0-4.5V7m4 2.9 4.6-1.5M14.5 14.5l2.8 4m-7.8-4-2.8 4M8 9.9 3.4 8.4"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path fill="currentColor" d="M20.6 14.9 22 13.5 20.6 12l1.4-1.4L19.9 8.5 18.5 9.9 14.1 5.5l1.4-1.4L13.4 2 12 3.4 10.6 2 9.1 3.4l1.5 1.5L4.9 10.6 3.4 9.1 2 10.6 3.4 12 2 13.4 4.1 15.5l1.4-1.4 4.4 4.4-1.4 1.4L10.6 22l1.4-1.4 1.4 1.4 1.5-1.4-1.5-1.5 5.7-5.7 1.5 1.5Z"/></symbol>
+    <symbol id="i-coach" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><path fill="currentColor" d="M5 21V3h11v1h3v17h2v2H3v-2h2Zm9-16H7v16h7V5Zm-2 7h1v2h-1v-2Z"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
+  </svg>
+
+  <script src="app.js"></script>
+</body>
+</html>
