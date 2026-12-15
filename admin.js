@@ -3,7 +3,7 @@
   var C = window.QUADFIT_CONFIG || {};
   var G = C.github || {};
   var API = "https://api.github.com/repos/" + G.owner + "/" + G.repo;
-  var MANIFEST = "media/media.json";
+  var MANIFEST = "media.json";
   var MAX_VIDEO = 50 * 1024 * 1024, MAX_IMG_SIDE = 2000;
   var $ = function (s) { return document.querySelector(s); };
   var token = sessionStorage.getItem("qf_token") || "";

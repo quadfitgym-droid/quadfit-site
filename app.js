@@ -275,7 +275,7 @@
   }
 
   function loadMedia() {
-    fetch("media/media.json?v=" + Date.now(), { cache: "no-store" })
+    fetch("media.json?v=" + Date.now(), { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (data) {
         var items = (data.items || []).slice().sort(function (a, b) { return (b.added || "").localeCompare(a.added || ""); });
