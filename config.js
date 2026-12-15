@@ -23,7 +23,7 @@ window.QUADFIT_CONFIG = {
      Messages are emailed to the gym through Web3Forms (free). Get a key at
      web3forms.com by entering the gym's email address, then paste it here.
      The email address itself never appears in the website. See SETUP.md, step 5. */
-  web3formsAccessKey: "",
+  web3formsAccessKey: "c6150ddc-3b8b-48b3-a729-259ae8db4888",
 
   /* ---------- Admin uploads (GitHub) ----------
      The repository that hosts this site. Uploads are saved here.
