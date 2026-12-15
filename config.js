@@ -34,5 +34,5 @@ window.QUADFIT_CONFIG = {
     branch: "main"
   },
   // Paste the "encrypted login" text generated on admin.html here.
-  adminLogin: ""
+  adminLogin: "qf1.ngHqDy3vgTmnsRrDA9wHTg==.VhD9pmOjpdPI1fxH.ZUqv2ztTeRmNdvrKjXlKOwcKSMi598ZmFXbu3Af50gNRZF7UsVTXC+xkpqvSRxdVoXDfwwSlM6qYW1rZeO2sf/E2Nyo/alSvXz+QKNf2YfzyZA+ifNG317MOLhexyQtSzEjB6guaWE6Z1kQU3g=="
 };
