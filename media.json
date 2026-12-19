@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "20261219195807-ige3o0.jpg",
+      "type": "image",
+      "src": "media/uploads/20261219195807-ige3o0.jpg",
+      "section": "gallery",
+      "caption": "",
+      "added": "2026-12-19T19:58:10.765Z"
+    },
+    {
+      "id": "20261219195810-byk67v.jpg",
+      "type": "image",
+      "src": "media/uploads/20261219195810-byk67v.jpg",
+      "section": "gallery",
+      "caption": "",
+      "added": "2026-12-19T19:58:13.992Z"
+    },
+    {
       "id": "ig-Dcd_cS7SOTD",
       "type": "instagram",
       "src": "https://www.instagram.com/reel/Dcd_cS7SOTD/",
